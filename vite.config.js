@@ -44,7 +44,7 @@ export default defineConfig(({ mode, command }) => {
     server: {
       port: 88,
       host: true,
-      open: true,
+      open: false,
       proxy: {
         // https://cn.vitejs.dev/config/#server-proxy
         '/dev-api': {
